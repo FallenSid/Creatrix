@@ -4,13 +4,6 @@ import { motion } from 'framer-motion';
 import { ArrowUpRight, Play } from 'lucide-react';
 import Image from "next/image";
 
-// const floatingLabels = [
-//   { text: 'Real Conversations', pos: { top: '10%', left: '35%' }, dotPos: 'right', delay: 0.8 },
-//   { text: 'Real Solutions', pos: { top: '22%', right: '-2%' }, dotPos: 'left', delay: 1.0 },
-//   { text: 'Real Problems', pos: { top: '54%', left: '22%' }, dotPos: 'right', delay: 1.2 },
-//   { text: 'Real Impact', pos: { bottom: '22%', right: '0%' }, dotPos: 'left', delay: 1.4 },
-// ];
-
 const floatingLabels = [
   {
     text: "Real Conversations",

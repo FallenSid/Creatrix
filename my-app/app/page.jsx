@@ -3,11 +3,12 @@
 import { motion, useScroll, useSpring } from 'framer-motion';
 import Navbar from '@/components/Navbar';
 import HeroSection from '@/components/HeroSection';
-// import StatsBar from '@/components/StatsBar';
 import ProcessSection from '@/components/ProcessSection';
 import WhatWeDoSection from '@/components/WhatWeDoSection';
-// import ProblemArchive from '@/components/ProblemArchive';
+import ContactHero from "@/components/ContactHero";
+import ConnectCards from "@/components/ConnectCards";
 import CTASection from '@/components/CTASection';
+import FAQ from "@/components/FAQ"
 import Footer from '@/components/Footer';
 
 export default function App() {
@@ -33,6 +34,9 @@ export default function App() {
         {/* <StatsBar /> */}
         <ProcessSection />
         <WhatWeDoSection />
+        <ContactHero/>
+        <ConnectCards/>
+        <FAQ/>
         {/* <ProblemArchive /> */}
         <CTASection />
       </main>
