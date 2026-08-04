@@ -90,18 +90,18 @@ export default function ContactHero() {
 
     const [submitted, setSubmitted] = useState(false);
     const [loading, setLoading] = useState(false);
-
+    const [status, setStatus] = useState("");
     async function handleSubmit(e) {
   e.preventDefault();
   setLoading(true);
 
   try {
     await emailjs.sendForm(
-      NEXT_PUBLIC_EMAILJS_SERVICE_ID,
-      NEXT_PUBLIC_EMAILJS_TEMPLATE_ID,
+      process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID,
+      process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID,
       formRef.current,
       {
-        publicKey: NEXT_PUBLIC_EMAILJS_PUBLIC_KEY,
+        publicKey: process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY,
       }
     );
 
