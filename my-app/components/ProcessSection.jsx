@@ -1,32 +1,32 @@
 import { motion, useInView } from 'framer-motion';
 import { useRef } from 'react';
-import { Users, MessageSquare, Code2, Rocket, BarChart3 } from 'lucide-react';
+import { Users, MessageSquare, Code2, Rocket, BarChart3, PenLine, ClipboardList } from 'lucide-react';
 
 const steps = [
   {
-    label: 'Explore',
+    label: 'Understand',
     icon: Users,
-    desc: 'We visit businesses and understand how they operate in real life.',
+    desc: 'We listen to your requirements, goals and ideas to understand exactly what you need.',
   },
   {
-    label: 'Discover',
-    icon: MessageSquare,
-    desc: 'We identify recurring problems that are wasting time, money and energy.',
+    label: 'Plan',
+    icon: ClipboardList,
+    desc: 'We define the scope, approach and timeline before getting to work.',
   },
   {
-    label: 'Build',
+    label: 'Design & Build',
     icon: Code2,
-    desc: 'We design and develop custom tech solutions tailored to those problems.',
+    desc: 'We design and develop a solution tailored to your requirements.',
+  },
+  {
+    label: 'Refine',
+    icon: PenLine,
+    desc: 'We review, test and make improvements based on your feedback.',
   },
   {
     label: 'Deliver',
     icon: Rocket,
-    desc: 'We deliver the solution and ensure it creates measurable impact.',
-  },
-  {
-    label: 'Share',
-    icon: BarChart3,
-    desc: 'We document the entire journey to educate, inspire and build trust.',
+    desc: 'We hand over the finished solution, ready for you to use.',
   },
 ];
 

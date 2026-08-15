@@ -6,7 +6,7 @@ import Image from "next/image";
 
 const floatingLabels = [
   {
-    text: "Real Conversations",
+    text: "Understand",
     pos: {
       top: "0%",
       left: "0%",
@@ -15,7 +15,7 @@ const floatingLabels = [
     dotPos: "right",
   },
   {
-    text: "Real Solutions",
+    text: "Development",
     pos: {
       top: "20%",
       right: "-18%",
@@ -23,7 +23,7 @@ const floatingLabels = [
     dotPos: "left",
   },
   {
-    text: "Real Problems",
+    text: "Deployee",
     pos: {
       top: "56%",
       left: "-24%",
@@ -31,7 +31,7 @@ const floatingLabels = [
     dotPos: "right",
   },
   {
-    text: "Real Impact",
+    text: "Deliver",
     pos: {
       bottom: "-2%",
       left: "50%",
@@ -43,7 +43,8 @@ const floatingLabels = [
 
 function HeroLogo() {
   return (
-    <div className="hero-logo-container mx-auto relative" style={{ width: 340, height: 340 }}>
+    <div className="hero-logo-container mx-auto relative" style={{ width: 390, height: 390 }}>
+    {/* <div className="hero-logo-container mx-auto relative" style={{ width: 340, height: 340 }}> */}
       {/* Outer ambient glow */}
       <motion.div
         className="absolute inset-0 rounded-full"
@@ -119,8 +120,8 @@ function HeroLogo() {
           <motion.div
             className="absolute -bottom-6 left-1/2 -translate-x-1/2"
             style={{
-              width: 180,
-              height: 20,
+              width: 190,
+              height: 22,
               background: 'radial-gradient(ellipse, rgba(57,255,20,0.6) 0%, transparent 70%)',
               filter: 'blur(12px)',
             }}
@@ -248,7 +249,7 @@ export default function HeroSection() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.2 }}
             >
-              We Discover. We Create. We Transform.
+              WE DESIGN. WE BUILD. WE DELIVER.
             </motion.p>
 
             {/* Main headline */}
@@ -259,9 +260,9 @@ export default function HeroSection() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.7, delay: 0.3 }}
               >
-                We don't build
-                <br />
-                products first.
+                You bring the idea.
+                {/* <br /> */}
+
               </motion.h1>
 
               <motion.h1
@@ -271,10 +272,10 @@ export default function HeroSection() {
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.7, delay: 0.45 }}
               >
-                We discover
+                We build it 
                 <br />
                 <span className="relative inline-block">
-                  problems first.
+                  into reality.
                   <motion.span
                     className="absolute -bottom-1 left-0 rounded-full"
                     style={{
@@ -297,7 +298,7 @@ export default function HeroSection() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.6 }}
             >
-              We explore markets, talk to real people, uncover meaningful problems and build tech solutions that create real impact.
+              We turn ideas into digital products that look great, work seamlessly and create real value for your business.
             </motion.p>
 
             {/* Buttons */}
@@ -312,7 +313,7 @@ export default function HeroSection() {
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
               >
-                Start a Conversation
+                Start a Project
                 <div className="w-7 h-7 rounded-full bg-black/20 flex items-center justify-center">
                   <ArrowUpRight size={15} />
                 </div>
@@ -326,7 +327,7 @@ export default function HeroSection() {
                 <div className="w-9 h-9 rounded-full border border-white/30 flex items-center justify-center shrink-0">
                   <Play size={13} fill="white" strokeWidth={0} />
                 </div>
-                Watch Our Journey
+                View Our Work
               </motion.button>
             </motion.div>
           </div>

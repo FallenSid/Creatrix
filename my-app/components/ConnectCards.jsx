@@ -52,7 +52,7 @@ const CARDS = [
     icon: Phone,
     title: "Call / WhatsApp",
     body: "Prefer talking? Let's connect directly.",
-    cta: "+91 8081964829",
+    cta: `+91 8081964829 \n +91 9555820610`,
     href: "tel:+918081964829",
     socials: false,
   },
@@ -68,10 +68,10 @@ const CARDS = [
 ];
 
 const SOCIALS = [
-  { Icon: IconInstagram, href: "#", label: "Instagram" },
-  { Icon: IconLinkedin,  href: "#", label: "LinkedIn"  },
-  { Icon: IconYoutube,   href: "#", label: "YouTube"   },
-  { Icon: IconX,         href: "#", label: "X"         },
+  // { Icon: IconLinkedin,  href: "#", label: "LinkedIn"  },
+  { Icon: IconInstagram, href: "https://www.instagram.com/creatrix106", label: "Instagram" },
+  { Icon: IconYoutube,   href: "https://youtube.com/@creatrix106", label: "YouTube"   },
+  { Icon: IconX,         href: "https://x.com/creatrix106", label: "X"         },
 ];
 
 export default function ConnectCards() {
@@ -128,9 +128,7 @@ export default function ConnectCards() {
                  rounded-2xl p-6 hover:border-[#39ff14]/40
                  transition-all duration-300
                  hover:shadow-[0_0_24px_rgba(57,255,20,0.1)] group"
-              // className="flex flex-col gap-4 bg-[#111] border border-[#222] rounded-2xl p-6
-              // hover:border-[#39ff14]/40 transition-all duration-300
-              // hover:shadow-[0_0_24px_rgba(57,255,20,0.1)] group"
+              
               >
 
 
@@ -149,6 +147,7 @@ export default function ConnectCards() {
                 <div className="flex items-center gap-3 mt-auto pt-3 border-t border-[#1e1e1e]">
                   {SOCIALS.map(({ Icon: SIcon, href: sh, label }) => (
                     <a
+                      target="_blank"
                       key={label}
                       href={sh}
                       aria-label={label}
@@ -169,7 +168,7 @@ export default function ConnectCards() {
                   className="flex items-center gap-2 text-[#39ff14] text-sm font-medium
                              mt-auto pt-3 border-t border-[#1e1e1e] group/link"
                 >
-                  <span className="truncate">{cta}</span>
+                  <span className="truncate whitespace-pre-line">{cta}</span>
                   <ArrowRight
                     size={14}
                     className="shrink-0 transition-transform duration-200 group-hover/link:translate-x-1"

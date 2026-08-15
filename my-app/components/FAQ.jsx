@@ -8,23 +8,23 @@ import { Clock, Mail, CalendarCheck, Plus, Minus, ArrowRight } from "lucide-reac
 const FAQS = [
   {
     q: "How does Creatrix work?",
-    a: "We start with a deep-dive conversation to understand your problem, then craft solutions that are tailored specifically for your context.",
+    a: "You tell us what you need, we understand your requirements, discuss the scope and expectations, and then build the solution for you.",
   },
   {
-    q: "What types of problems do you solve?",
-    a: "From product strategy and UX to full-stack development and brand identity — we tackle complex challenges across domains.",
+    q: "What services do you offer?",
+    a: "We offer custom digital services including web design, web development, UI/UX, and other technology solutions based on your requirements.",
   },
   {
-    q: "Do you work with small businesses?",
-    a: "Absolutely. We love working with small businesses and startups where impact is most visible.",
+    q: "Can you work with small businesses and individuals?",
+    a: "Absolutely. We work with individuals, startups, and small businesses to turn their requirements into practical digital solutions.",
   },
   {
-    q: "How long does it take to build a solution?",
-    a: "Timelines vary by scope. Most projects run 4–12 weeks. We'll give you a clear roadmap upfront.",
+    q: "How long does a project take?",
+    a: "It depends on the scope and complexity of the project. Once we understand your requirements, we'll give you a clear timeline before we begin.",
   },
   {
-    q: "How can we get started?",
-    a: "Just fill out the form above or email us. We'll set up a free 30-minute discovery call to see if we're a fit.",
+    q: "How can I get started?",
+    a: "Simply fill out our contact form or reach out to us directly. Tell us what you need, and we'll get back to you to discuss the project.",
   },
 ];
 

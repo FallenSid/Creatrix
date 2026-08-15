@@ -5,7 +5,7 @@ import { Mail, ArrowRight, MapPin, Phone } from 'lucide-react';
 import Image from 'next/image';
 
 const companyLinks = ['About Us', 'Our Process', 'Contact'];
-const resourceLinks = ['Problem Archive', 'Interviews', 'Insights', 'FAQs'];
+const resourceLinks = ['Our Work', 'Our Process', 'FAQs', 'Contact'];
 
 export default function Footer() {
   const ref = useRef(null);
@@ -63,18 +63,19 @@ export default function Footer() {
 
 
         <div className="space-y-1">
-          <p className="text-white/50 text-xs">Discovering problems.</p>
-          <p className="text-white/50 text-xs">Creating solutions.</p>
-          <p className="text-white/50 text-xs">Transforming businesses.</p>
+          <p className="text-white/50 text-xs">Designing ideas.</p>
+          <p className="text-white/50 text-xs">Building solutions.</p>
+          <p className="text-white/50 text-xs">Delivering results.</p>
         </div>
 
         {/* Social icons */}
         <div className="flex items-center gap-3">
           {[
-            { label: 'IG', href: '#' },
-            { label: 'LI', href: '#' },
-            { label: 'YT', href: '#' },
-            { label: '✉', href: '#' },
+            // { label: 'LI', href: '#' },
+            { label: 'IG', href: 'https://www.instagram.com/creatrix106' },
+            { label: 'YT', href: 'https://youtube.com/@creatrix106' },
+            { label: 'X', href: 'https://x.com/creatrix106' },
+            { label: '✉', href:"mailto:creatrix106@gmail.com"},
           ].map(({ label, href }, i) => (
             <motion.a
               key={i}
@@ -144,8 +145,9 @@ export default function Footer() {
           </li>
           <li className="flex items-center gap-3">
             <Phone size={14} color="#39ff14" />
-            <a href="tel:+911234567890" className="text-white/50 text-sm hover:text-[#39ff14] transition-colors">
-              +91 8081964829
+            <a href="tel:+919555820610" className="text-white/50 text-sm hover:text-[#39ff14] transition-colors">
+              +91 8081964829 <br />
+              +91 9555820610
             </a>
           </li>
           <li className="flex items-center gap-3">
@@ -190,7 +192,7 @@ export default function Footer() {
     animate={inView ? { opacity: 1 } : {}}
     transition={{ duration: 0.6, delay: 0.4 }}
   >
-    <p className="text-white/30 text-sm">© 2025 Creatrix. All rights reserved.</p>
+    <p className="text-white/30 text-sm">© 2026 Creatrix. All rights reserved.</p>
   </motion.div>
       </div >
     </footer >

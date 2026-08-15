@@ -97,9 +97,9 @@ export default function CTASection() {
                   animate={inView ? { opacity: 1, x: 0 } : {}}
                   transition={{ duration: 0.6, delay: 0.2 }}
                 >
-                  Have a problem your business
+                  Have a project in mind?
                   <br className="hidden sm:block" />
-                  <span className="text-[#39ff14]"> faces every day?</span>
+                  <span className="text-[#39ff14]"> Let's build it together.</span>
                 </motion.h2>
                 <motion.p
                   className="text-white/55 text-sm mt-2"
@@ -107,7 +107,7 @@ export default function CTASection() {
                   animate={inView ? { opacity: 1, x: 0 } : {}}
                   transition={{ duration: 0.6, delay: 0.32 }}
                 >
-                  Let's talk. We'll listen, understand and see how we can help.
+                  Tell us what you need, and we'll turn your requirements into a solution that works for you.
                 </motion.p>
               </div>
             </div>
@@ -121,7 +121,7 @@ export default function CTASection() {
               animate={inView ? { opacity: 1, x: 0 } : {}}
               transition={{ duration: 0.6, delay: 0.42 }}
             >
-              Start a Conversation
+              Start a Project
               <div className="w-8 h-8 rounded-full bg-black/20 flex items-center justify-center">
                 <ArrowUpRight size={16} strokeWidth={2.5} />
               </div>

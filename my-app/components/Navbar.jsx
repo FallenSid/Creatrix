@@ -99,7 +99,8 @@ export default function Navbar() {
             </div>
 
             {/* ── CTA Button ── */}
-            <motion.button
+            <motion.a 
+              href="#contact"
               className="hidden lg:flex btn-primary items-center gap-2 px-5 py-2.5 text-sm font-bold"
               whileHover={{ scale: 1.06 }}
               whileTap={{ scale: 0.95 }}
@@ -111,7 +112,7 @@ export default function Navbar() {
               <div className="w-5 h-5 rounded-full bg-black/20 flex items-center justify-center">
                 <ArrowUpRight size={12} strokeWidth={2.5} />
               </div>
-            </motion.button>
+            </motion.a>
 
             {/* ── Mobile Hamburger ── */}
             <motion.button

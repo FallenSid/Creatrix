@@ -5,30 +5,30 @@ import { Globe, CheckSquare, Layers, Headphones, ArrowRight, CheckCircle2 } from
 const services = [
   {
     icon: Globe,
-    title: 'Market Exploration',
-    desc: 'We go to the ground, talk to business owners and observe real-world challenges.',
+    title: 'Understanding Your Needs',
+    desc: 'We start by understanding your goals, requirements and what you want to achieve.',
   },
   {
     icon: CheckSquare,
-    title: 'Problem Validation',
-    desc: 'We analyse conversations and find patterns in problems that matter.',
+    title: 'Planning the Solution',
+    desc: 'We define the scope, features and approach before we start building.',
   },
   {
     icon: Layers,
     title: 'Custom Solutions',
-    desc: 'We build scalable, simple and effective solutions tailored to your business.',
+    desc: 'We build digital solutions tailored to your requirements, brand and goals.',
   },
   {
     icon: Headphones,
-    title: 'Long-Term Support',
-    desc: 'We stay with you, improve continuously and grow together.',
+    title: 'Feedback & Refinement',
+    desc: 'We review your feedback, make adjustments and polish the final result.',
   },
 ];
 
 const reasons = [
-  'We build what businesses actually need.',
-  'We save time, reduce costs and remove frustration.',
-  'We create long-term value, not temporary fixes.',
+  'Built around your requirements.',
+  'Clear communication throughout the project.',
+  'Designed to be practical, polished and ready to use.',
 ];
 
 export default function WhatWeDoSection() {
@@ -68,7 +68,7 @@ export default function WhatWeDoSection() {
                 animate={leftInView ? { opacity: 1, y: 0 } : {}}
                 transition={{ duration: 0.6, delay: 0.1 }}
               >
-                We turn real problems into powerful solutions.
+                We turn your requirements into digital experiences.
               </motion.h2>
             </div>
 
@@ -85,7 +85,7 @@ export default function WhatWeDoSection() {
                     transition={{ duration: 0.5, delay: 0.2 + i * 0.1 }}
                   >
                     <motion.div
-                      className="w-11 h-11 rounded-xl bg-[#39ff14]/08 border border-[#39ff14]/20 flex items-center justify-center flex-shrink-0"
+                      className="w-11 h-11 rounded-xl bg-[#39ff14]/08 border border-[#39ff14]/20 flex items-center justify-center shrink-0"
                       style={{ background: 'rgba(57,255,20,0.07)' }}
                       whileHover={{ scale: 1.1, background: 'rgba(57,255,20,0.15)', borderColor: 'rgba(57,255,20,0.5)' }}
                     >
@@ -129,7 +129,7 @@ export default function WhatWeDoSection() {
               }}
             >
               <img
-                src="https://images.pexels.com/photos/6803529/pexels-photo-6803529.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=800&w=600"
+                src='./images/we-do-hero.png'
                 alt="Team solving problems"
                 className="w-full object-cover"
                 style={{ height: '480px', filter: 'brightness(0.6) saturate(0.6) hue-rotate(60deg)' }}
@@ -170,9 +170,9 @@ export default function WhatWeDoSection() {
                       animate={{ scale: [1, 1.5, 1] }}
                       transition={{ duration: 1.5, repeat: Infinity }}
                     />
-                    <p className="text-white font-bold text-sm">Real-world research in action</p>
+                    <p className="text-white font-bold text-sm">From idea to execution</p>
                   </div>
-                  <p className="text-white/45 text-xs mt-1 ml-5">We go where the problems are.</p>
+                  <p className="text-white/45 text-xs mt-1 ml-5">We turn your requirements into something real.</p>
                 </div>
               </motion.div>
             </div>
@@ -187,7 +187,7 @@ export default function WhatWeDoSection() {
                 animate={rightInView ? { opacity: 1, y: 0 } : {}}
                 transition={{ duration: 0.5, delay: 0.1 }}
               >
-                Why It Matters
+                 WHY CREATRIX
               </motion.p>
               <motion.h2
                 className="text-3xl sm:text-4xl font-bold text-white leading-snug"
@@ -195,7 +195,7 @@ export default function WhatWeDoSection() {
                 animate={rightInView ? { opacity: 1, y: 0 } : {}}
                 transition={{ duration: 0.6, delay: 0.2 }}
               >
-                Most companies guess. We listen.
+                You know what you need. We know how to build it.
               </motion.h2>
             </div>
 
@@ -205,7 +205,7 @@ export default function WhatWeDoSection() {
               animate={rightInView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.5, delay: 0.3 }}
             >
-              Most products are built in offices. We believe the best solutions are born in the real world.
+             Whether you need a website, web application or a custom digital solution, we focus on understanding your requirements and delivering exactly what you need.
             </motion.p>
 
             <div className="space-y-5">
@@ -221,7 +221,7 @@ export default function WhatWeDoSection() {
                     animate={{ scale: [1, 1.1, 1] }}
                     transition={{ duration: 2, repeat: Infinity, delay: i * 0.5 }}
                   >
-                    <CheckCircle2 size={18} color="#39ff14" className="flex-shrink-0 mt-0.5" />
+                    <CheckCircle2 size={18} color="#39ff14" className="shrink-0 mt-0.5" />
                   </motion.div>
                   <p className="text-white/65 text-sm leading-relaxed">{r}</p>
                 </motion.div>
@@ -245,7 +245,7 @@ export default function WhatWeDoSection() {
               animate={rightInView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.5, delay: 0.72 }}
             >
-              Let's Make an Impact
+              Start a Project
               <div className="w-7 h-7 rounded-full border border-current flex items-center justify-center">
                 <ArrowRight size={13} />
               </div>

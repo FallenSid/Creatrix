@@ -10,10 +10,10 @@ import {
 
 /* ── Feature pills ───────────────────────────────────────────── */
 const FEATURES = [
-    { icon: MessageSquare, title: "Real Conversations", sub: "We listen first. Always." },
+    { icon: MessageSquare, title: "Clear Communication", sub: "We keep you updated throughout the project." },
     { icon: Zap, title: "Quick Response", sub: "We reply within 24 hours." },
     { icon: Shield, title: "Confidentiality", sub: "Your information stays safe." },
-    { icon: Users, title: "Long Term Vision", sub: "We build lasting partnerships." },
+    { icon: Users, title: "Client Focused", sub: "We build around your requirements, not a one-size-fits-all solutions." },
 ];
 
 /* ── Reusable animated input ─────────────────────────────────── */
@@ -168,7 +168,7 @@ export default function ContactHero() {
                                  transition={{ duration: 0.5, delay: 0.72 }}
                                  whileHover={{ x: 4 }}
                                >
-                                 Learn More About Us
+                                 Tell us what you need
                                </motion.a>
                              </div>
 
@@ -179,9 +179,9 @@ export default function ContactHero() {
                         animate={inView ? "visible" : "hidden"}
                         className="text-[#8a8a8a] text-base sm:text-lg leading-relaxed max-w-md"
                     >
-                        Have a problem that needs solving?<br />
-                        Want to collaborate or partner with us?<br />
-                        We&apos;re always open to real conversations<br />
+                        Have a project in mind?<br />
+                        Need a website, application, or custom digital solution?<br />
+                        Tell us what you're looking for and let's build it together.<br />
                         and new opportunities.
                     </motion.p>
 
