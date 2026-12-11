@@ -41,12 +41,12 @@ function FloatingPlates() {
         >
           {i === plates.length - 1 && (
             <Image
-              src="/images/creatrix-logo.svg"
+              src="/images/creatrix-logo.jpeg"
               alt=""
               width={120}
               height={120}
               unoptimized
-              className="h-28 w-28 drop-shadow-[0_0_24px_rgba(57,255,20,0.7)] sm:h-32 sm:w-32"
+              className="h-28 w-28 rounded-full drop-shadow-[0_0_24px_rgba(57,255,20,0.7)] sm:h-32 sm:w-32"
             />
           )}
         </motion.div>

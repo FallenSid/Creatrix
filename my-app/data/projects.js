@@ -42,14 +42,14 @@ export const featuredProjects = [
     images: [
       {
         label: "Dashboard",
-        src: `${IMG_BASE}/creatrix-pulse-dashboard.svg`,
+        src: `${IMG_BASE}/creatrix-pulse-dashboard.png`,
         alt: "Creatrix Pulse dashboard overview (placeholder)",
         width: 1600,
         height: 1000,
       },
       {
         label: "Data upload",
-        src: `${IMG_BASE}/creatrix-pulse-upload.svg`,
+        src: `${IMG_BASE}/creatrix-pulse-upload.png`,
         alt: "Creatrix Pulse data upload flow (placeholder)",
         width: 1600,
         height: 1000,
@@ -113,14 +113,14 @@ export const featuredProjects = [
     images: [
       {
         label: "Home",
-        src: `${IMG_BASE}/sahayak-home.svg`,
+        src: `${IMG_BASE}/sahayak-home.png`,
         alt: "Sahayak AI home screen (placeholder)",
         width: 1600,
         height: 1000,
       },
       {
         label: "Symptom Analyser",
-        src: `${IMG_BASE}/sahayak-symptom-analyser.svg`,
+        src: `${IMG_BASE}/sahayak-symptom-analyser.png`,
         alt: "Sahayak AI symptom analyser (placeholder)",
         width: 1600,
         height: 1000,
@@ -166,7 +166,7 @@ export const featuredProjects = [
     safetyNote:
       "Sahayak is an informational aid, not a medical device. It does not diagnose or replace professional medical advice.",
     // No deployed URL exists in the project configuration yet — add it here to enable the button.
-    liveUrl: null,
+    liveUrl: "sahayakapi.vercel.app",
     caseStudyUrl: null,
   },
 ];
@@ -186,13 +186,13 @@ export const otherProjects = {
       description:
         "A refined hotel website experience designed to communicate elegance, hospitality and a premium accommodation experience.",
       image: {
-        src: `${IMG_BASE}/cedar-vale-hotel.svg`,
+        src: `${IMG_BASE}/cedar-vale-hotel.png`,
         alt: "Cedar Vale Hotel website (placeholder)",
         width: 1600,
         height: 1000,
       },
       tech: [], // add confirmed technologies here
-      liveUrl: null,
+      liveUrl: "https://cedarvalehotel.vercel.app/",
     },
     {
       id: "ashvathha",
@@ -203,13 +203,13 @@ export const otherProjects = {
       description:
         "A web experience dedicated to the world of Ashvathha, bringing its characters, lore and volumes together through an immersive fan-focused interface.",
       image: {
-        src: `${IMG_BASE}/ashvathha.svg`,
+        src: `${IMG_BASE}/ashvathha.png`,
         alt: "Ashvathha fanpage (placeholder)",
         width: 1600,
         height: 1000,
       },
       tech: [], // add confirmed technologies here
-      liveUrl: null,
+      liveUrl: "https://ashvathha.vercel.app/",
     },
   ],
 };

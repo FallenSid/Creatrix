@@ -1,17 +1,27 @@
 @import "tailwindcss";
 
-*, *::before, *::after {
-  box-sizing: border-box;
-}
+@theme inline {
+  /* Shared variables (2nd file prioritized) */
+  --color-bg: #0a0a0a;
+  --color-card: #161616;
+  --color-muted: #8a8a8a;
+  --font-sans: 'Inter', system-ui, sans-serif;
 
-* {
-  font-family: 'Inter', sans-serif;
-  scroll-behavior: smooth;
+  /* Unique to 1st file */
+  --color-bg-2: #0b0d0b;
+  --color-brand: #39ff14;
+  --color-line: #1f241f;
 
+  /* Unique to 2nd file (added to @theme for Tailwind v4 compatibility) */
+  --color-surface: #111111;
+  --color-border: #222222;
+  --color-green: #39ff14;
+  --color-green-dim: #2ed60f;
+  --color-text: #ffffff;
 }
 
 :root {
-  /* Brand colours */
+  /* Brand colours (2nd file prioritized) */
   --color-bg:        #0a0a0a;
   --color-surface:   #111111;
   --color-card:      #161616;
@@ -21,33 +31,48 @@
   --color-text:      #ffffff;
   --color-muted:     #8a8a8a;
 
-  /* Typography */
+  /* Typography (2nd file prioritized) */
   --font-sans: 'Inter', system-ui, sans-serif;
+
+  /* Unique to 1st file */
+  --brand: #39ff14;
+  color-scheme: dark;
 }
-html {
+
+/* ─── Base & Resets ─── */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+* {
+  font-family: 'Inter', sans-serif;
   scroll-behavior: smooth;
 }
 
-body {
-  background-color: #000000;
-  color: #ffffff;
-  overflow-x: hidden;
+html {
+  scroll-behavior: smooth;
+  background: #050505;
 }
 
-/* ─── Scrollbar ─── */
+body {
+  background-color: #000000; /* 2nd file prioritized over #050505 */
+  color: #ffffff;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ─── Scrollbar & Selection ─── */
 ::-webkit-scrollbar { width: 5px; }
 ::-webkit-scrollbar-track { background: #080808; }
 ::-webkit-scrollbar-thumb {
   background: #39ff14;
   border-radius: 3px;
 }
-::selection { background: var(--color-green); color: #000; }
 
-
-/* Green glow helper */
-.glow-green {
-  box-shadow: 0 0 20px rgba(57, 255, 20, 0.35),
-              0 0 60px rgba(57, 255, 20, 0.15);
+::selection { 
+  background: var(--color-green); /* 2nd file prioritized */
+  color: #000; 
 }
 
 input:-webkit-autofill,
@@ -56,7 +81,22 @@ textarea:-webkit-autofill {
   -webkit-text-fill-color: #ffffff !important;
 }
 
-/* ─── Keyframes ─── */
+/* ─── Keyframes (Combined from 1st & 2nd) ─── */
+@keyframes grid-drift {
+  from { background-position: 0 0; }
+  to { background-position: 56px 56px; }
+}
+
+@keyframes glow-pulse {
+  0%, 100% { opacity: 0.55; transform: scale(1); }
+  50% { opacity: 0.9; transform: scale(1.08); }
+}
+
+@keyframes float-y {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-14px); }
+}
+
 @keyframes pulse-glow {
   0%, 100% {
     box-shadow: 0 0 15px rgba(57,255,20,0.3), 0 0 30px rgba(57,255,20,0.15);
@@ -93,14 +133,42 @@ textarea:-webkit-autofill {
   100% { transform: translateY(100vh); }
 }
 
-/* ─── Utilities ─── */
+/* ─── Utilities & Animations ─── */
+.animate-grid-drift { animation: grid-drift 14s linear infinite; }
+.animate-glow-pulse { animation: glow-pulse 9s ease-in-out infinite; }
+.animate-float-y { animation: float-y 7s ease-in-out infinite; }
 .animate-pulse-glow { animation: pulse-glow 2.5s ease-in-out infinite; }
 .animate-float { animation: float 4s ease-in-out infinite; }
 .animate-spin-slow { animation: spin-slow 10s linear infinite; }
 .animate-spin-slow-reverse { animation: spin-slow-reverse 15s linear infinite; }
-.neon-text { text-shadow: 0 0 20px rgba(57,255,20,0.5), 0 0 40px rgba(57,255,20,0.2); }
 
-/* ─── Navbar ─── */
+.neon-text { 
+  text-shadow: 0 0 20px rgba(57,255,20,0.5), 0 0 40px rgba(57,255,20,0.2); 
+}
+
+.glow-green {
+  box-shadow: 0 0 20px rgba(57, 255, 20, 0.35),
+              0 0 60px rgba(57, 255, 20, 0.15);
+}
+
+/* ─── Grids & Backgrounds ─── */
+.bg-tech-grid {
+  background-image:
+    linear-gradient(to right, rgba(57, 255, 20, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(57, 255, 20, 0.06) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse at 50% 30%, #000 20%, transparent 75%);
+  -webkit-mask-image: radial-gradient(ellipse at 50% 30%, #000 20%, transparent 75%);
+}
+
+.grid-bg {
+  background-image:
+    linear-gradient(rgba(57,255,20,0.022) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(57,255,20,0.022) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+
+/* ─── Navbar & Mobile Menu ─── */
 .navbar-blur {
   backdrop-filter: blur(24px);
   -webkit-backdrop-filter: blur(24px);
@@ -108,7 +176,6 @@ textarea:-webkit-autofill {
   border-bottom: 1px solid rgba(255,255,255,0.055);
 }
 
-/* ─── Nav links ─── */
 .nav-link {
   position: relative;
   transition: color 0.25s;
@@ -129,6 +196,11 @@ textarea:-webkit-autofill {
 .nav-link:hover::after { width: 100%; }
 .nav-link.active { color: #fff; }
 .nav-link.active::after { width: 100%; }
+
+.mobile-menu {
+  background: rgba(3,5,3,0.98);
+  backdrop-filter: blur(24px);
+}
 
 /* ─── Buttons ─── */
 .btn-primary {
@@ -229,7 +301,7 @@ textarea:-webkit-autofill {
   border: 1px solid rgba(60,140,255,0.2);
 }
 
-/* ─── Hero logo ─── */
+/* ─── Other Components ─── */
 .hero-logo-container {
   position: relative;
   display: flex;
@@ -237,7 +309,6 @@ textarea:-webkit-autofill {
   justify-content: center;
 }
 
-/* ─── Floating labels ─── */
 .floating-label {
   background: rgba(8,12,8,0.9);
   border: 1px solid rgba(57,255,20,0.25);
@@ -251,7 +322,6 @@ textarea:-webkit-autofill {
   box-shadow: 0 4px 20px rgba(0,0,0,0.5);
 }
 
-/* ─── CTA section ─── */
 .cta-wrap {
   background: linear-gradient(135deg, rgba(15,35,15,0.95) 0%, rgba(8,12,8,0.95) 60%, rgba(5,10,5,0.95) 100%);
   border: 1px solid rgba(57,255,20,0.18);
@@ -280,7 +350,6 @@ textarea:-webkit-autofill {
   pointer-events: none;
 }
 
-/* ─── Newsletter input ─── */
 .newsletter-input {
   background: rgba(255,255,255,0.05);
   border: 1px solid rgba(255,255,255,0.1);
@@ -296,21 +365,6 @@ textarea:-webkit-autofill {
 .newsletter-input:focus { border-color: rgba(57,255,20,0.4); }
 .newsletter-input::placeholder { color: rgba(255,255,255,0.28); font-size: 13px; }
 
-/* ─── Mobile menu ─── */
-.mobile-menu {
-  background: rgba(3,5,3,0.98);
-  backdrop-filter: blur(24px);
-}
-
-/* ─── Grid bg pattern ─── */
-.grid-bg {
-  background-image:
-    linear-gradient(rgba(57,255,20,0.022) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(57,255,20,0.022) 1px, transparent 1px);
-  background-size: 60px 60px;
-}
-
-/* ─── Animated underline ─── */
 .underline-green {
   position: relative;
   display: inline-block;
@@ -327,10 +381,19 @@ textarea:-webkit-autofill {
   box-shadow: 0 0 10px rgba(57,255,20,0.6);
 }
 
-/* ─── Section divider ─── */
 .section-divider {
   height: 1px;
   background: linear-gradient(90deg, transparent, rgba(57,255,20,0.15), transparent);
   margin: 0 auto;
   max-width: 1280px;
+}
+
+/* ─── Media Queries ─── */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .animate-grid-drift,
+  .animate-glow-pulse,
+  .animate-float-y {
+    animation: none;
+  }
 }
